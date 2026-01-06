@@ -260,33 +260,118 @@ body {
   display: flex;
   padding: 80px;
   gap: 50px;
-}
-
-.features-img img {
-  width: 150%;
-  height: 70vh;
-  margin-left: 150px;
-}
-
-.texts h2 {
-  font-size: 40px;
-}
-
-.texts p {
-  padding-left: 10px;
-  line-height: 40px;
-}
-
-.icons {
-  display: flex;
+  align-items: center;
+  background: #ffffff;
 }
 
 .features-text {
+  width: 50%;
   display: flex;
-  justify-content: flex-start;
-  margin-top: 100px;
   flex-direction: column;
-  gap: 20px;
+  gap: 24px;
+}
+
+.texts h2 {
+  font-size: 42px;
+  font-weight: bold;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.texts p {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 8px 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.feature-icon {
+  font-size: 20px;
+  color: #245a88;
+}
+
+.features-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.more-link {
+  color: #0f172a;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.more-link:hover {
+  color: #245a88;
+}
+
+.features-img {
+  width: 50%;
+  position: relative;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.features-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70px;
+  height: 70px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s;
+}
+
+.play-button:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-left: 20px solid #245a88;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  margin-left: 4px;
 }
 
 /* GALLERY */
