@@ -6,11 +6,10 @@ function Hero() {
         <p>
           Egestas pretium aenean pharetra magna ac.
           <br />
-          Et tortor consequat id porta nibh. Lorem ipsum
+          Et tortor consequat id porta nibh venenatis cras sed.
           <br />
-          dolor sit amet consectetur adipisicing elit.
+          Vel turpis nunc eget lorem dolor sed.
         </p>
-        <div className="line" />
       </div>
 
       <div className="hero-img">
