@@ -1,6 +1,6 @@
-## Hosteller React App
+## PGStay React App
 
-This is the React version of your Hosteller hostel-booking landing page, built with Vite for a modern, fast development experience.
+This is the React version of a PG accommodation landing page tailored for students, built with Vite for a modern, fast development experience.
 
 ### Scripts
 

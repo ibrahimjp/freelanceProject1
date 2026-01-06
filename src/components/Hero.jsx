@@ -2,18 +2,20 @@ function Hero() {
   return (
     <section className="hero">
       <div className="hero-text">
-        <h1>Hosteller — amazing hostel for the free spirited traveler</h1>
+        <div className="hero-line"></div>
+        <h1>PGStay — Comfortable PGs for students near campus</h1>
         <p>
-          Egestas pretium aenean pharetra magna ac.
+          Safe, affordable, student-friendly PG accommodations.
           <br />
-          Et tortor consequat id porta nibh venenatis cras sed.
+          Flexible stays, high-speed WiFi, and quiet study spaces.
           <br />
-          Vel turpis nunc eget lorem dolor sed.
+          Move in easily and focus on your studies.
         </p>
+        <div className="hero-line-bottom"></div>
       </div>
 
       <div className="hero-img">
-        <img src="/assets/image.png" alt="Hostel hero" />
+        <img src="/assets/image.png" alt="PG hero" />
       </div>
     </section>
   );

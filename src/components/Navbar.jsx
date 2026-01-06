@@ -1,7 +1,7 @@
 function Navbar() {
   return (
     <header className="navbar">
-      <div className="logo">Hosteller</div>
+      <div className="logo">PGStay</div>
       <nav>
         <a href="#" className="active">
           Home
@@ -10,7 +10,7 @@ function Navbar() {
         <a href="#">Rooms</a>
         <a href="#">News</a>
         <a href="#">Pages</a>
-        <button className="btn-light">Contacts</button>
+        <button className="btn-light">Contact Us</button>
       </nav>
     </header>
   );

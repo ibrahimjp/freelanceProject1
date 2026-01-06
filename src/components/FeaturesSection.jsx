@@ -3,30 +3,38 @@ function FeaturesSection() {
     <section className="features">
       <div className="features-text">
         <div className="texts">
-          <h2>We have everything you need</h2>
-          <p>Posuere morbi leo urna molestie at elementum eu facilisis sed. Diam phasellus vestibulum lorem sed risus ultricies tristique.</p>
+          <h2>Student-friendly amenities</h2>
+          <p>Designed for students: quiet study corners, meals, laundry, and reliable WiFi for academic life.</p>
         </div>
         <div className="features-list">
           <div className="feature-item">
-            <span className="feature-icon">📶</span>
-            <span>Free available high speed WiFi</span>
+            <div className="feature-icon-wrapper">
+              <span className="feature-icon">📶</span>
+            </div>
+            <span className="feature-text">High-speed WiFi included</span>
           </div>
           <div className="feature-item">
-            <span className="feature-icon">📍</span>
-            <span>Convenient location in the center</span>
+            <div className="feature-icon-wrapper">
+              <span className="feature-icon">📍</span>
+            </div>
+            <span className="feature-text">Close to campus and public transport</span>
           </div>
           <div className="feature-item">
-            <span className="feature-icon">🧳</span>
-            <span>Free storage of luggage of any size</span>
+            <div className="feature-icon-wrapper">
+              <span className="feature-icon">🧳</span>
+            </div>
+            <span className="feature-text">On-site laundry and meal options</span>
           </div>
           <div className="feature-item">
-            <span className="feature-icon">🅿️</span>
-            <span>Parking place allocated to you</span>
+            <div className="feature-icon-wrapper">
+              <span className="feature-icon">🅿️</span>
+            </div>
+            <span className="feature-text">24/7 security and study spaces</span>
           </div>
         </div>
         <div className="features-actions">
-          <button className="btn-primary">Book now</button>
-          <a href="#" className="more-link">More about →</a>
+          <button className="btn-primary">Book a Room</button>
+          <a href="#" className="more-link">Learn more →</a>
         </div>
       </div>
 
@@ -34,7 +42,7 @@ function FeaturesSection() {
         <div className="image-wrapper">
           <img src="/assets/image5.png" alt="Features" />
           <div className="play-button">
-            <div className="play-icon">▶</div>
+            <div className="play-icon"></div>
           </div>
         </div>
       </div>
