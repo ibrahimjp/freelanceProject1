@@ -38,6 +38,27 @@ body {
   backdrop-filter: blur(10px);
 }
 
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.navbar-left {
+  flex: 1;
+}
+
+.navbar-center {
+  flex: 0;
+}
+
+.navbar-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
 .navbar nav {
   display: flex;
   align-items: center;
@@ -899,6 +920,21 @@ body {
     display: inline-flex;
   }
 
+  /* For mobile layout, center the logo */
+  .navbar-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .navbar-left {
+    flex: 0;
+  }
+  
+  .navbar-right {
+    flex: 0;
+  }
+
   /* when open, show a full-screen stacked nav */
   .nav-links.open {
     display: flex;
@@ -950,6 +986,11 @@ body {
     padding: 20px;
   }
 
+  .navbar-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
   .navbar nav {
     display: none;
   }
@@ -957,6 +998,21 @@ body {
   /* Only show nav when menu is open */
   .nav-links.open {
     display: flex;
+  }
+
+  /* For mobile layout, center the logo */
+  .navbar-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .navbar-left {
+    flex: 0;
+  }
+  
+  .navbar-right {
+    flex: 0;
   }
 
   .navbar nav a {
