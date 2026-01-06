@@ -1,16 +1,41 @@
+import { useState, useEffect } from "react";
+
 function Navbar() {
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    function onKey(e) {
+      if (e.key === "Escape") setOpen(false);
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
   return (
     <header className="navbar">
       <div className="logo">PGStay</div>
-      <nav>
-        <a href="#" className="active">
+
+      <button
+        className={`hamburger ${open ? "is-active" : ""}`}
+        aria-label="Toggle menu"
+        aria-expanded={open}
+        aria-controls="primary-navigation"
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span className="hamburger-box">
+          <span className="hamburger-inner" />
+        </span>
+      </button>
+
+      <nav id="primary-navigation" className={`nav-links ${open ? "open" : ""}`}>
+        <a href="#" className="active" onClick={() => setOpen(false)}>
           Home
         </a>
-        <a href="#">About</a>
-        <a href="#">Rooms</a>
-        <a href="#">News</a>
-        <a href="#">Pages</a>
-        <button className="btn-light">Contact Us</button>
+        <a href="#" onClick={() => setOpen(false)}>About</a>
+        <a href="#" onClick={() => setOpen(false)}>Rooms</a>
+        <a href="#" onClick={() => setOpen(false)}>News</a>
+        <a href="#" onClick={() => setOpen(false)}>Pages</a>
+        <button className="btn-light" onClick={() => setOpen(false)}>Contact Us</button>
       </nav>
     </header>
   );
